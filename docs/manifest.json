@@ -1,0 +1,35 @@
+{
+  "repo_source": "/home/user/grok",
+  "repo_fingerprint": "3d64b1d8c1d595dd8ebdb7771998823f1b14c7b3",
+  "generator_version": "1.0.0",
+  "generation_timestamp": "2025-11-18T22:44:01.328062",
+  "files_scanned": 18,
+  "docs_created": 47,
+  "folders": [
+    "grok",
+    "scripts",
+    "nbs"
+  ],
+  "root_files": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "setup.py"
+  ],
+  "completion_timestamp": "2025-11-18T22:51:31.778239",
+  "file_breakdown": {
+    "root_files": 4,
+    "grok_module": 7,
+    "scripts": 8,
+    "notebooks": 1
+  },
+  "documentation_breakdown": {
+    "per_file_docs": 18,
+    "per_file_keywords": 18,
+    "folder_indexes": 4,
+    "global_docs": 4,
+    "metadata": 1
+  },
+  "total_doc_files": 46,
+  "verification_status": "PASSED"
+}
